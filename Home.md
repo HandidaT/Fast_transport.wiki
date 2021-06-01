@@ -1,0 +1,1 @@
+This application provides information on buses to commuters. It lets users search for best bus route options. Application suggests the fastest and shortest routes from source to destination. Application is currently focused on CTU(Chandigarh Transport Undertaking) buses. CTU system is used by lot of people, especially students.
