@@ -8,4 +8,4 @@ Our application provides information on buses to commuters. It lets users search
 
 
 ### Challenge:
-Collecting distance data between consecutive stops has been challenging. 
+Collecting distance data between consecutive stops is challenging. 
