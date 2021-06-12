@@ -7,4 +7,5 @@ When using ctu buses we noticed that sometimes there is more than one bus from l
 Our application provides information on buses to commuters. It lets users search for best bus route options. Application suggests the fastest and shortest routes from source to destination. Application is currently focused on Chandigarh Transport Undertaking buses. 
 
 
-Challenge:
+### Challenge:
+Collecting distance data between consecutive stops has been challenging. 
