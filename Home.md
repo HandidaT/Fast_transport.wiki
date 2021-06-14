@@ -9,3 +9,11 @@ Our application provides information on buses to commuters. It lets users search
 
 ### Challenge:
 Collecting distance data between consecutive stops is challenging. 
+
+
+
+
+
+####Collaborators:
+https://github.com/Rajatuser
+https://github.com/janam5232
